@@ -1,5 +1,9 @@
 # WinFo - what's new
 
+## Version 1.11.1 - 2026-12-03
+
+- Graphics driver versions now also show the **graphics maker's own version number**, so they match the NVIDIA app, AMD Software and Intel's driver assistant. Windows numbers drivers differently: for example Windows' 32.0.16.2101 is NVIDIA 621.01 - so if the NVIDIA app offers 621.47, that's a newer driver. Shown on the Graphics page, the Drivers page and the Summary's Graphics card (NVIDIA and Intel worked out from Windows' number; AMD's Adrenalin version read from what AMD's installer recorded)
+
 ## Version 1.11.0 - 2026-12-03
 
 - New **Processor Health** page (Hardware): the Intel 13th / 14th Gen "Vmin Shift" check. Many Core i5 / i7 / i9 desktop processors of those generations (for example the i9-13900K and i9-14900K) can be permanently damaged by too much voltage unless the motherboard BIOS has Intel's fix. WinFo tells you whether this processor is affected (using its model and CPUID signature, so the unaffected Alder Lake-based chips and laptop chips are recognized), which microcode the BIOS provides, and which of Intel's fixes (0x125, 0x129, 0x12B, 0x12F) are included or missing

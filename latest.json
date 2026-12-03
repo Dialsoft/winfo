@@ -1,12 +1,12 @@
 {
-  "version": "1.11.0",
+  "version": "1.11.1",
   "url": "https://raw.githubusercontent.com/Dialsoft/winfo/main/WinFo.exe",
-  "sha256": "ac748ef8fbb71e9e9f2b1ddd21159b3b74162ed0683f6726e1c3732cda2b9ba8",
-  "size": 1472512,
+  "sha256": "eb63bde162f0b21da507efd05d2d663c379848a21e783f8d7697b1690da75b43",
+  "size": 1476608,
   "released": "2026-12-03",
-  "notes": "- New **Processor Health** page (Hardware): the Intel 13th / 14th Gen \"Vmin Shift\" check. Many Core i5 / i7 / i9 desktop processors of those generations (for example the i9-13900K and i9-14900K) can be permanently damaged by too much voltage unless the motherboard BIOS has Intel's fix. WinFo tells you whether this processor is affected (using its model and CPUID signature, so the unaffected Alder Lake-based chips and laptop chips are recognized), which microcode the BIOS provides, and which of Intel's fixes (0x125, 0x129, 0x12B, 0x12F) are included or missing\n- **Signs of damage**: processor hardware errors (WHEA), WHEA blue screens (0x124) and program crashes - especially illegal-instruction and access-violation crashes - from the last 90 days\n- Motherboard, BIOS version and date, a direct link to the board's BIOS download page (MSI boards go straight to their own BIOS page), the BIOS settings Intel recommends (Intel Default Settings; PL1 / PL2 253 W and 307 A for the i9-13900K / 14900K), how to test the processor (Intel Processor Diagnostic Tool, OCCT) and the 5-year warranty\n- A **Summary notification** with an \"Open Processor Health\" link when an affected processor isn't protected or shows signs of damage, and the status on the Summary's Processor card\n- The fleet spreadsheet (/fleet) has a new **Intel 13/14th Gen protection** column, added at the end so existing spreadsheets stay lined up\n- **Settings > Processor health check**: switch the notification on or off, choose the microcode needed (Intel's current advice, 0x12F, by default - pick a newer one if Intel releases it) and how many days of event logs to search",
+  "notes": "- Graphics driver versions now also show the **graphics maker's own version number**, so they match the NVIDIA app, AMD Software and Intel's driver assistant. Windows numbers drivers differently: for example Windows' 32.0.16.2101 is NVIDIA 621.01 - so if the NVIDIA app offers 621.47, that's a newer driver. Shown on the Graphics page, the Drivers page and the Summary's Graphics card (NVIDIA and Intel worked out from Windows' number; AMD's Adrenalin version read from what AMD's installer recorded)",
   "setup": "https://raw.githubusercontent.com/Dialsoft/winfo/main/WinFo-Setup.exe",
-  "setup_sha256": "49cac45a83a0538911b571254e4fedea083338749e16e6b91036edb815882809",
-  "setup_size": 2897422,
+  "setup_sha256": "dd97bde9562545f2a24ecf33ccc8c994ab881751b5a089b91a5957065e0f7f56",
+  "setup_size": 2899130,
   "page": "https://github.com/Dialsoft/winfo/blob/main/CHANGELOG.md"
 }
