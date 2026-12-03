@@ -1,5 +1,14 @@
 # WinFo - what's new
 
+## Version 1.11.0 - 2026-12-03
+
+- New **Processor Health** page (Hardware): the Intel 13th / 14th Gen "Vmin Shift" check. Many Core i5 / i7 / i9 desktop processors of those generations (for example the i9-13900K and i9-14900K) can be permanently damaged by too much voltage unless the motherboard BIOS has Intel's fix. WinFo tells you whether this processor is affected (using its model and CPUID signature, so the unaffected Alder Lake-based chips and laptop chips are recognized), which microcode the BIOS provides, and which of Intel's fixes (0x125, 0x129, 0x12B, 0x12F) are included or missing
+- **Signs of damage**: processor hardware errors (WHEA), WHEA blue screens (0x124) and program crashes - especially illegal-instruction and access-violation crashes - from the last 90 days
+- Motherboard, BIOS version and date, a direct link to the board's BIOS download page (MSI boards go straight to their own BIOS page), the BIOS settings Intel recommends (Intel Default Settings; PL1 / PL2 253 W and 307 A for the i9-13900K / 14900K), how to test the processor (Intel Processor Diagnostic Tool, OCCT) and the 5-year warranty
+- A **Summary notification** with an "Open Processor Health" link when an affected processor isn't protected or shows signs of damage, and the status on the Summary's Processor card
+- The fleet spreadsheet (/fleet) has a new **Intel 13/14th Gen protection** column, added at the end so existing spreadsheets stay lined up
+- **Settings > Processor health check**: switch the notification on or off, choose the microcode needed (Intel's current advice, 0x12F, by default - pick a newer one if Intel releases it) and how many days of event logs to search
+
 ## Version 1.10.0 - 2026-11-24
 
 - New **.NET Readiness** page (Software): can this PC or server run programs built with **.NET 11**, and **.NET 12** as planned? .NET 11 requires a processor with the x86-64-v2 instruction sets (CX16, POPCNT, SSE3, SSSE3, SSE4.1, SSE4.2) - without them .NET 11 programs won't start. Green or red verdict, every instruction set checked, start-up speed (x86-64-v3), and the .NET versions already installed

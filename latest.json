@@ -1,12 +1,12 @@
 {
-  "version": "1.10.0",
+  "version": "1.11.0",
   "url": "https://raw.githubusercontent.com/Dialsoft/winfo/main/WinFo.exe",
-  "sha256": "30b8c1229020f7a187a7ac1c6798cc2db4dd6f8b28e5ff2fff1ea8c937684790",
-  "size": 1430016,
-  "released": "2026-11-24",
-  "notes": "- New **.NET Readiness** page (Software): can this PC or server run programs built with **.NET 11**, and **.NET 12** as planned? .NET 11 requires a processor with the x86-64-v2 instruction sets (CX16, POPCNT, SSE3, SSSE3, SSE4.1, SSE4.2) - without them .NET 11 programs won't start. Green or red verdict, every instruction set checked, start-up speed (x86-64-v3), and the .NET versions already installed\n- Reads the processor directly (CPUID, like Sysinternals Coreinfo), so older servers (Windows Server 2012 R2 / 2016) are checked correctly too; the System Summary instruction-set tags use it as well\n- **Virtual machines**: shows what the VM passes through and the Hyper-V, VMware EVC and Proxmox/KVM settings that can hide the needed instruction sets\n- The Summary's **Processor** card shows the .NET 11 / 12 verdict, and the fleet spreadsheet (/fleet) has a new **.NET 11 ready** column (added at the end, so existing spreadsheets stay lined up)\n- Fixed: in fleet spreadsheets the \"Age (years, from BIOS)\" column title split into two, shifting the titles after it by one. WinFo now repairs the title line of an existing spreadsheet by itself the next time it adds a PC",
+  "sha256": "ac748ef8fbb71e9e9f2b1ddd21159b3b74162ed0683f6726e1c3732cda2b9ba8",
+  "size": 1472512,
+  "released": "2026-12-03",
+  "notes": "- New **Processor Health** page (Hardware): the Intel 13th / 14th Gen \"Vmin Shift\" check. Many Core i5 / i7 / i9 desktop processors of those generations (for example the i9-13900K and i9-14900K) can be permanently damaged by too much voltage unless the motherboard BIOS has Intel's fix. WinFo tells you whether this processor is affected (using its model and CPUID signature, so the unaffected Alder Lake-based chips and laptop chips are recognized), which microcode the BIOS provides, and which of Intel's fixes (0x125, 0x129, 0x12B, 0x12F) are included or missing\n- **Signs of damage**: processor hardware errors (WHEA), WHEA blue screens (0x124) and program crashes - especially illegal-instruction and access-violation crashes - from the last 90 days\n- Motherboard, BIOS version and date, a direct link to the board's BIOS download page (MSI boards go straight to their own BIOS page), the BIOS settings Intel recommends (Intel Default Settings; PL1 / PL2 253 W and 307 A for the i9-13900K / 14900K), how to test the processor (Intel Processor Diagnostic Tool, OCCT) and the 5-year warranty\n- A **Summary notification** with an \"Open Processor Health\" link when an affected processor isn't protected or shows signs of damage, and the status on the Summary's Processor card\n- The fleet spreadsheet (/fleet) has a new **Intel 13/14th Gen protection** column, added at the end so existing spreadsheets stay lined up\n- **Settings > Processor health check**: switch the notification on or off, choose the microcode needed (Intel's current advice, 0x12F, by default - pick a newer one if Intel releases it) and how many days of event logs to search",
   "setup": "https://raw.githubusercontent.com/Dialsoft/winfo/main/WinFo-Setup.exe",
-  "setup_sha256": "8c4684477864b7f0acfef24f988c7a26e2d5295e15ed314d846696fe8a2db70e",
-  "setup_size": 2711940,
+  "setup_sha256": "49cac45a83a0538911b571254e4fedea083338749e16e6b91036edb815882809",
+  "setup_size": 2897422,
   "page": "https://github.com/Dialsoft/winfo/blob/main/CHANGELOG.md"
 }
