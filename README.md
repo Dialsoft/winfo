@@ -8,7 +8,7 @@ It's built for IT technicians working on client PCs, and friendly enough for any
 
 🌐 **[dialsoft.com/winfo](https://dialsoft.com/winfo)** — the WinFo page with the explainer video · 📘 **[User manual (PDF)](WinFo-User-Manual.pdf)** · 🎬 [Explainer video (MP4)](https://github.com/Dialsoft/winfo/raw/main/WinFo-explainer.mp4)
 
-Install it with `WinFo-Setup.exe` (just for you, no administrator password), or download the portable `WinFo.exe` and run it - from a USB stick, a network share, or pushed through a remote-support tool.
+Install it with `WinFo-Setup.exe` (in Program Files for everyone on the PC; Windows asks for administrator rights; `/S` installs silently), or download the portable `WinFo.exe` and run it - from a USB stick, a network share, or pushed through a remote-support tool.
 
 ---
 

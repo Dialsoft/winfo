@@ -1,12 +1,12 @@
 {
-  "version": "1.11.1",
+  "version": "1.11.2",
   "url": "https://raw.githubusercontent.com/Dialsoft/winfo/main/WinFo.exe",
-  "sha256": "eb63bde162f0b21da507efd05d2d663c379848a21e783f8d7697b1690da75b43",
-  "size": 1476608,
-  "released": "2026-12-03",
-  "notes": "- Graphics driver versions now also show the **graphics maker's own version number**, so they match the NVIDIA app, AMD Software and Intel's driver assistant. Windows numbers drivers differently: for example Windows' 32.0.16.2101 is NVIDIA 621.01 - so if the NVIDIA app offers 621.47, that's a newer driver. Shown on the Graphics page, the Drivers page and the Summary's Graphics card (NVIDIA and Intel worked out from Windows' number; AMD's Adrenalin version read from what AMD's installer recorded)",
+  "sha256": "4a459814ea8e65cb10b65fca7a73b6092dbdc15e29c3eba78587aca1438a180c",
+  "size": 1480192,
+  "released": "2026-12-25",
+  "notes": "- **New installer**: WinFo-Setup.exe now uses the Dialsoft installer, the same one as DIALMENU - the animated Dialsoft logo, a folder page that checks as you type (WinFo open, version already installed, free space), a progress bar with details, and \"What's new\" release notes built in\n- Installs **for everyone who uses this computer**, in C:\\Program Files\\WinFo (Windows asks for administrator rights), with a Dialsoft group in the Start menu, an optional desktop shortcut and an entry in Settings > Apps. Silent install for IT: WinFo-Setup.exe /S (and /D=folder to choose the folder)\n- Copies from the old installer (in your own account's AppData folder) are replaced by the new one automatically; your settings and saved snapshots are kept\n- **Updates for WinFo in Program Files**: WinFo downloads the new WinFo-Setup.exe, checks it (size, SHA-256 checksum and that it's Dialsoft's), and runs it quietly - Windows asks once for administrator rights, then WinFo restarts on the new version. The portable WinFo.exe keeps updating itself in place, as before\n- The uninstaller has the same look, says what goes and what stays, and only deletes your settings and snapshots when you tick the box",
   "setup": "https://raw.githubusercontent.com/Dialsoft/winfo/main/WinFo-Setup.exe",
-  "setup_sha256": "dd97bde9562545f2a24ecf33ccc8c994ab881751b5a089b91a5957065e0f7f56",
-  "setup_size": 2899130,
+  "setup_sha256": "9f02fba4a234e472efa8c9fa489ade2c4732dfc9cb74d0ae90906ca47799adca",
+  "setup_size": 3040802,
   "page": "https://github.com/Dialsoft/winfo/blob/main/CHANGELOG.md"
 }

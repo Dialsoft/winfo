@@ -1,5 +1,13 @@
 # WinFo - what's new
 
+## Version 1.11.2 - 2026-12-25
+
+- **New installer**: WinFo-Setup.exe now uses the Dialsoft installer, the same one as DIALMENU - the animated Dialsoft logo, a folder page that checks as you type (WinFo open, version already installed, free space), a progress bar with details, and "What's new" release notes built in
+- Installs **for everyone who uses this computer**, in C:\Program Files\WinFo (Windows asks for administrator rights), with a Dialsoft group in the Start menu, an optional desktop shortcut and an entry in Settings > Apps. Silent install for IT: WinFo-Setup.exe /S (and /D=folder to choose the folder)
+- Copies from the old installer (in your own account's AppData folder) are replaced by the new one automatically; your settings and saved snapshots are kept
+- **Updates for WinFo in Program Files**: WinFo downloads the new WinFo-Setup.exe, checks it (size, SHA-256 checksum and that it's Dialsoft's), and runs it quietly - Windows asks once for administrator rights, then WinFo restarts on the new version. The portable WinFo.exe keeps updating itself in place, as before
+- The uninstaller has the same look, says what goes and what stays, and only deletes your settings and snapshots when you tick the box
+
 ## Version 1.11.1 - 2026-12-03
 
 - Graphics driver versions now also show the **graphics maker's own version number**, so they match the NVIDIA app, AMD Software and Intel's driver assistant. Windows numbers drivers differently: for example Windows' 32.0.16.2101 is NVIDIA 621.01 - so if the NVIDIA app offers 621.47, that's a newer driver. Shown on the Graphics page, the Drivers page and the Summary's Graphics card (NVIDIA and Intel worked out from Windows' number; AMD's Adrenalin version read from what AMD's installer recorded)
