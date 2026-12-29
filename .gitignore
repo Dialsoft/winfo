@@ -10,3 +10,5 @@
 !WinFo-Setup.exe
 !WinFo-User-Manual.pdf
 !WinFo-explainer.mp4
+# "Live updating" marker for dialsoft.com while a release is being made (see dialsoft-site CLAUDE.md)
+!updating.json
