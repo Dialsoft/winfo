@@ -1,5 +1,19 @@
 # WinFo - what's new
 
+## Version 1.12.0 - 2026-12-29
+
+- **New Displays page** (Hardware): everything about every screen - laptop panel, monitor or TV - in plain English:
+  - What it is: maker, model, the laptop panel's own part number (click to look it up), serial number, product code, and when it was made
+  - How it's connected: HDMI, DisplayPort, USB-C / Thunderbolt or built-in; what its HDMI input can do (HDMI 2.1 FRL, 2.0, 1.4); DisplayPort version and lanes; the graphics card driving it
+  - Size and sharpness: screen size, native resolution, aspect ratio, pixels per inch, and Windows' scale
+  - Speed: the resolution and exact refresh rate in use, the top refresh rate, every refresh rate Windows offers, and the variable refresh range (FreeSync, G-SYNC Compatible, Adaptive-Sync, HDMI VRR)
+  - Color: panel bits per color, what is sent right now, color gamut (sRGB, DCI-P3, Adobe RGB and BT.2020 coverage), white point, gamma, LCD or OLED
+  - HDR: HDR10, HLG, Dolby Vision, HDR10+, with peak, full-screen and black brightness; whether HDR and wide color are on in Windows, and the SDR content brightness
+  - Speakers and sound formats, gaming features (ALLM, DSC), laptop brightness, touch screen and pen, every resolution offered, and the raw EDID data
+- **Amber warnings** when a display isn't at its native resolution (blurry text) or runs below its top refresh rate (for example a 144 Hz monitor left at 60 Hz), with how to fix it. Both can be turned off in Settings > Displays
+- The Summary's Graphics card now has a line per display (resolution and refresh in use, amber when not at its best); the Graphics page links each display to the Displays page
+- **Service tag**: shown as the maker names it - Dell's Service Tag with its Express Service Code, HP's serial number with its product number, Lenovo's serial number with its machine type / model - in the This PC box, on the Summary and on the Computer / BIOS page. Click it to copy it and open the maker's warranty page. Custom-built PCs say so and show the motherboard's serial number
+
 ## Version 1.11.2 - 2026-12-25
 
 - **New installer**: WinFo-Setup.exe now uses the Dialsoft installer, the same one as DIALMENU - the animated Dialsoft logo, a folder page that checks as you type (WinFo open, version already installed, free space), a progress bar with details, and "What's new" release notes built in
